@@ -1,0 +1,12 @@
+# All open-source, no paid API keys
+streamlit>=1.50
+pandas>=2.2
+altair>=5.3
+requests>=2.32
+beautifulsoup4>=4.12
+airportsdata>=20240101
+APScheduler>=3.10,<4
+python-dotenv>=1.0
+# Headless Chromium - Google Flights renders results with JavaScript.
+# After installing, run once:  python -m playwright install chromium
+playwright>=1.48
